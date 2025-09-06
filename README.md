@@ -174,3 +174,15 @@ Pull requests are welcome! If you want to contribute new commands, backend enhan
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
+
+## 👤 Author
+
+**Syed Hussain Ahmad**  
+- GitHub: [@SyedHussainAhmad](https://github.com/SyedHussainAhmad)  
+- LinkedIn: [Syed Hussain Ahmad](https://www.linkedin.com/in/syedhussainahmad/)
+
+**Special Thanks**
+- Syed Fassih Shah: [@FassihShah](https://github.com/fassihshah/)
+
+---
+⭐ Star this repository if you found it helpful!
